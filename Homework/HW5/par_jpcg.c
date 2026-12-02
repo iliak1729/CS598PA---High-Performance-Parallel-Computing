@@ -153,6 +153,9 @@ int main(int argc, char *argv[]) {
   int direction_updates = 0;
   int residual_checks = 0;
 
+  // Reset communication timers and counters
+  msg_reset_timers(&msg);
+
   // Synchronize before starting timer
   msg_barrier(&msg);
 
@@ -290,7 +293,35 @@ int main(int argc, char *argv[]) {
   double end = msg_wtime();
 
   double elapsed_local = end - start;
+
+  // Save local communication timings
+  double halo_local = msg.time_halo;
+  double sum_local = msg.time_sum;
+  double max_local = msg.time_max;
+
+  // Save communication counters
+  int halo_calls = msg.halo_calls;
+  int sum_calls = msg.sum_calls;
+  int max_calls = msg.max_calls;
+
+  // Compute remaining local execution time
+  double other_local = elapsed_local - halo_local - sum_local - max_local;
+
+  // Maximum wall-clock time across all ranks
   double elapsed = msg_global_max(elapsed_local, &msg);
+
+  // Average execution times across all ranks
+  double elapsed_avg = msg_global_sum(elapsed_local, &msg) / msg.size;
+  double halo_avg = msg_global_sum(halo_local, &msg) / msg.size;
+  double sum_avg = msg_global_sum(sum_local, &msg) / msg.size;
+  double max_avg = msg_global_sum(max_local, &msg) / msg.size;
+  double other_avg = msg_global_sum(other_local, &msg) / msg.size;
+
+  // Communication cost percentages
+  double halo_pct = 100.0 * halo_avg / elapsed_avg;
+  double sum_pct = 100.0 * sum_avg / elapsed_avg;
+  double max_pct = 100.0 * max_avg / elapsed_avg;
+  double other_pct = 100.0 * other_avg / elapsed_avg;
 
   // Recover full solution: u = u0 + ub
   for (int j = 0; j <= ny + 1; ++j) {
@@ -378,6 +409,24 @@ int main(int argc, char *argv[]) {
     printf("FLOPs per iteration:        %.6e\n", flops_per_iter);
     printf("Total FLOPs:                %.6e\n", total_flops);
     printf("Performance (GFLOPS):       %.6f\n", gflops);
+    printf("------------------------------------------\n");
+    printf("Communication Statistics\n");
+    printf("------------------------------------------\n");
+    printf("Halo exchange calls:        %d\n", halo_calls);
+    printf("Allreduce SUM calls:        %d\n", sum_calls);
+    printf("Allreduce MAX calls:        %d\n", max_calls);
+    printf("------------------------------------------\n");
+    printf("Average execution time:     %.6e s\n", elapsed_avg);
+    printf("Average halo time:          %.6e s\n", halo_avg);
+    printf("Average Allreduce SUM time: %.6e s\n", sum_avg);
+    printf("Average Allreduce MAX time: %.6e s\n", max_avg);
+    printf("Average other time:         %.6e s\n", other_avg);
+    printf("------------------------------------------\n");
+    printf("Halo exchange cost:         %.2f %%\n", halo_pct);
+    printf("Allreduce SUM cost:         %.2f %%\n", sum_pct);
+    printf("Allreduce MAX cost:         %.2f %%\n", max_pct);
+    printf("Other cost:                 %.2f %%\n", other_pct);
+    printf("------------------------------------------\n");
     if (fixed_iterations) {
       printf("Benchmark completed:        %s\n",
              iter == maxiter ? "Yes" : "No");

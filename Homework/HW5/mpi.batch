@@ -1,0 +1,82 @@
+#!/bin/bash
+
+#SBATCH --account=26fa-cs598pa-eng
+#SBATCH --partition=eng-instruction
+#SBATCH --time=02:00:00
+#SBATCH --nodes=2
+#SBATCH --ntasks-per-node=64
+#SBATCH --cpus-per-task=1
+#SBATCH --exclusive
+#SBATCH --job-name=HW5_Benchmark
+#SBATCH --output=benchmark_%j.out
+#SBATCH --error=benchmark_%j.err
+
+set -euo pipefail
+
+# ==========================================================
+# Set working directory
+# ==========================================================
+
+cd "$SLURM_SUBMIT_DIR"
+
+# ==========================================================
+# Load MPI
+# ==========================================================
+
+module load openmpi
+
+# ==========================================================
+# Prevent unwanted threading
+# ==========================================================
+
+export OMP_NUM_THREADS=1
+
+# ==========================================================
+# Print job information
+# ==========================================================
+
+echo "=========================================="
+echo "           SLURM JOB INFORMATION"
+echo "=========================================="
+
+echo "Job ID:              $SLURM_JOB_ID"
+echo "Allocated nodes:     $SLURM_JOB_NODELIST"
+echo "Number of nodes:     $SLURM_JOB_NUM_NODES"
+echo "Allocated MPI tasks: $SLURM_NTASKS"
+echo "CPUs per task:       $SLURM_CPUS_PER_TASK"
+echo "Working directory:   $(pwd)"
+echo "Start time:          $(date)"
+
+echo "=========================================="
+
+# ==========================================================
+# Hardware and software information
+# ==========================================================
+
+module list
+lscpu
+mpiexec --version
+mpicc --version
+gcc --version
+
+# ==========================================================
+# Clean previous compilation
+# ==========================================================
+
+make clean
+
+# ==========================================================
+# Run selected cluster experiments
+# ==========================================================
+
+bash run_all.sh scripts/config_cluster.sh
+
+# ==========================================================
+# Completion
+# ==========================================================
+
+echo "=========================================="
+echo "           BENCHMARKS COMPLETE"
+echo "=========================================="
+
+echo "End time: $(date)"

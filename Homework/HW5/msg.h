@@ -36,6 +36,15 @@ typedef struct {
   int bottom;
   int top;
 
+  // Communication timers
+  double time_halo;
+  double time_sum;
+  double time_max;
+
+  // Communication counters
+  int halo_calls;
+  int sum_calls;
+  int max_calls;
 } Msg;
 
 // Initialize MPI
@@ -48,13 +57,16 @@ void msg_finalize(Msg *msg);
 void msg_decompose(Msg *msg, int nx_global, int ny_global);
 
 // Perform halo exchanges
-void msg_exchange(double *u, const Msg *msg);
+void msg_exchange(double *u, Msg *msg);
 
 // Compute a global sum
-double msg_global_sum(double local_value, const Msg *msg);
+double msg_global_sum(double local_value, Msg *msg);
 
 // Compute a global maximum
-double msg_global_max(double local_value, const Msg *msg);
+double msg_global_max(double local_value, Msg *msg);
+
+// Reset communication timers and counters
+void msg_reset_timers(Msg *msg);
 
 // Synchronize all MPI ranks
 void msg_barrier(const Msg *msg);

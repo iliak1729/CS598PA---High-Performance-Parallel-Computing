@@ -14,6 +14,8 @@ void msg_finalize(Msg *msg) {
 // Construct the domain decomposition
 void msg_decompose(Msg *msg, int nx_global, int ny_global) {
 
+  // Initialize communication timers and counters
+  msg_reset_timers(msg);
   // Store global grid dimensions
   msg->nx_global = nx_global;
   msg->ny_global = ny_global;
@@ -92,7 +94,10 @@ void msg_decompose(Msg *msg, int nx_global, int ny_global) {
 }
 
 // Perform halo exchanges
-void msg_exchange(double *u, const Msg *msg) {
+void msg_exchange(double *u, Msg *msg) {
+
+  // Start halo exchange timer
+  double t_start = MPI_Wtime();
 
   // Local grid dimensions
   int nx = msg->nx;
@@ -228,24 +233,60 @@ void msg_exchange(double *u, const Msg *msg) {
     free(sendbuf[d]);
     free(recvbuf[d]);
   }
+
+  // Accumulate halo exchange time
+  msg->time_halo += MPI_Wtime() - t_start;
+
+  // Increment halo exchange counter
+  msg->halo_calls++;
 }
 
 // Compute a global sum
-double msg_global_sum(double local_value, const Msg *msg) {
+double msg_global_sum(double local_value, Msg *msg) {
+
   double global_value;
 
+  // Start timer
+  double t_start = MPI_Wtime();
+
   MPI_Allreduce(&local_value, &global_value, 1, MPI_DOUBLE, MPI_SUM, msg->comm);
+
+  // Accumulate time and increment counter
+  msg->time_sum += MPI_Wtime() - t_start;
+  msg->sum_calls++;
 
   return global_value;
 }
 
 // Compute a global maximum
-double msg_global_max(double local_value, const Msg *msg) {
+double msg_global_max(double local_value, Msg *msg) {
+
   double global_value;
+
+  // Start timer
+  double t_start = MPI_Wtime();
 
   MPI_Allreduce(&local_value, &global_value, 1, MPI_DOUBLE, MPI_MAX, msg->comm);
 
+  // Accumulate time and increment counter
+  msg->time_max += MPI_Wtime() - t_start;
+  msg->max_calls++;
+
   return global_value;
+}
+
+// Reset communication timers and counters
+void msg_reset_timers(Msg *msg) {
+
+  // Reset timers
+  msg->time_halo = 0.0;
+  msg->time_sum = 0.0;
+  msg->time_max = 0.0;
+
+  // Reset counters
+  msg->halo_calls = 0;
+  msg->sum_calls = 0;
+  msg->max_calls = 0;
 }
 
 // Synchronize all MPI ranks
