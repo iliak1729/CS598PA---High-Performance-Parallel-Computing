@@ -1,0 +1,943 @@
+campaign,nx,ny,nz,px,py,pz,overlap,coarse,s,reason
+spatial_convergence,15,15,15,2,2,2,0,1,8,Insufficient coarse-grid unknowns
+spatial_convergence,15,15,15,2,2,2,0,1,16,Incompatible coarse-grid alignment
+spatial_convergence,15,15,15,2,2,2,0,1,32,Incompatible coarse-grid alignment
+spatial_convergence,15,15,15,2,2,2,0,1,64,Incompatible coarse-grid alignment
+spatial_convergence,15,15,15,2,2,2,1,1,8,Insufficient coarse-grid unknowns
+spatial_convergence,15,15,15,2,2,2,1,1,16,Incompatible coarse-grid alignment
+spatial_convergence,15,15,15,2,2,2,1,1,32,Incompatible coarse-grid alignment
+spatial_convergence,15,15,15,2,2,2,1,1,64,Incompatible coarse-grid alignment
+spatial_convergence,31,31,31,2,2,2,0,1,16,Insufficient coarse-grid unknowns
+spatial_convergence,31,31,31,2,2,2,0,1,32,Incompatible coarse-grid alignment
+spatial_convergence,31,31,31,2,2,2,0,1,64,Incompatible coarse-grid alignment
+spatial_convergence,31,31,31,2,2,2,1,1,16,Insufficient coarse-grid unknowns
+spatial_convergence,31,31,31,2,2,2,1,1,32,Incompatible coarse-grid alignment
+spatial_convergence,31,31,31,2,2,2,1,1,64,Incompatible coarse-grid alignment
+validation,31,31,31,2,1,1,0,1,16,Insufficient coarse-grid unknowns
+validation,31,31,31,2,1,1,1,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,4,1,1,0,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,4,1,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,4,1,1,1,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,4,1,1,1,1,32,Incompatible coarse-grid alignment
+validation,31,31,31,2,2,1,0,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,2,2,1,0,1,32,Insufficient coarse-grid unknowns
+validation,31,31,31,2,2,1,1,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,2,2,1,1,1,32,Insufficient coarse-grid unknowns
+decomposition,63,63,63,8,1,1,0,1,8,Insufficient coarse-grid unknowns
+decomposition,63,63,63,8,1,1,0,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,1,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,1,1,1,1,8,Insufficient coarse-grid unknowns
+decomposition,63,63,63,8,1,1,1,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,1,1,1,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,4,2,1,0,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,4,2,1,0,1,32,Incompatible coarse-grid alignment
+validation,31,31,31,2,2,2,0,1,16,Insufficient coarse-grid unknowns
+spatial_convergence,63,63,63,2,2,2,0,1,32,Insufficient coarse-grid unknowns
+spatial_convergence,63,63,63,2,2,2,0,1,64,Incompatible coarse-grid alignment
+decomposition,63,63,63,4,2,1,1,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,4,2,1,1,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,2,2,2,0,1,32,Insufficient coarse-grid unknowns
+validation,31,31,31,2,2,2,1,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,2,2,2,1,1,32,Insufficient coarse-grid unknowns
+decomposition,63,63,63,16,1,1,0,1,8,Incompatible coarse-grid alignment
+decomposition,63,63,63,16,1,1,0,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,16,1,1,0,1,32,Incompatible coarse-grid alignment
+validation,31,31,31,4,2,2,0,1,8,Insufficient coarse-grid unknowns
+validation,31,31,31,4,2,2,0,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,16,1,1,1,1,8,Incompatible coarse-grid alignment
+decomposition,63,63,63,16,1,1,1,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,16,1,1,1,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,2,1,0,1,8,Insufficient coarse-grid unknowns
+decomposition,63,63,63,8,2,1,0,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,2,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,2,1,1,1,8,Insufficient coarse-grid unknowns
+decomposition,63,63,63,8,2,1,1,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,2,1,1,1,32,Incompatible coarse-grid alignment
+validation,31,31,31,4,2,2,1,1,8,Insufficient coarse-grid unknowns
+validation,31,31,31,4,2,2,1,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,4,4,1,0,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,4,4,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,4,4,1,1,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,4,4,1,1,1,32,Incompatible coarse-grid alignment
+validation,31,31,31,4,4,2,0,1,8,Insufficient coarse-grid unknowns
+validation,31,31,31,4,4,2,0,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,4,2,2,0,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,4,2,2,0,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,4,2,2,1,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,4,2,2,1,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,32,1,1,0,1,8,Incompatible coarse-grid alignment
+decomposition,63,63,63,32,1,1,0,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,32,1,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,32,1,1,1,1,8,Incompatible coarse-grid alignment
+decomposition,63,63,63,32,1,1,1,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,32,1,1,1,1,32,Incompatible coarse-grid alignment
+validation,31,31,31,4,4,2,1,1,8,Insufficient coarse-grid unknowns
+validation,31,31,31,4,4,2,1,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,16,2,1,0,1,8,Incompatible coarse-grid alignment
+decomposition,63,63,63,16,2,1,0,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,16,2,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,16,2,1,1,1,8,Incompatible coarse-grid alignment
+decomposition,63,63,63,16,2,1,1,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,16,2,1,1,1,32,Incompatible coarse-grid alignment
+spatial_convergence,63,63,63,2,2,2,1,1,32,Insufficient coarse-grid unknowns
+spatial_convergence,63,63,63,2,2,2,1,1,64,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,4,1,0,1,8,Insufficient coarse-grid unknowns
+decomposition,63,63,63,8,4,1,0,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,4,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,4,1,1,1,8,Insufficient coarse-grid unknowns
+decomposition,63,63,63,8,4,1,1,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,4,1,1,1,32,Incompatible coarse-grid alignment
+spatial_convergence,127,127,127,2,2,2,0,1,4,Coarse unknown limit exceeded
+decomposition,63,63,63,8,2,2,0,1,8,Insufficient coarse-grid unknowns
+decomposition,63,63,63,8,2,2,0,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,2,2,0,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,2,2,1,1,8,Insufficient coarse-grid unknowns
+decomposition,63,63,63,8,2,2,1,1,16,Incompatible coarse-grid alignment
+decomposition,63,63,63,8,2,2,1,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,4,4,2,0,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,4,4,2,0,1,32,Incompatible coarse-grid alignment
+decomposition,63,63,63,4,4,2,1,1,16,Insufficient coarse-grid unknowns
+decomposition,63,63,63,4,4,2,1,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,4,1,1,0,1,32,Insufficient coarse-grid unknowns
+decomposition,127,127,127,4,1,1,1,1,32,Insufficient coarse-grid unknowns
+decomposition,127,127,127,8,1,1,0,1,16,Insufficient coarse-grid unknowns
+decomposition,127,127,127,8,1,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,8,1,1,1,1,16,Insufficient coarse-grid unknowns
+decomposition,127,127,127,8,1,1,1,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,4,2,1,0,1,32,Insufficient coarse-grid unknowns
+decomposition,127,127,127,4,2,1,1,1,32,Insufficient coarse-grid unknowns
+decomposition,127,127,127,16,1,1,0,1,8,Insufficient coarse-grid unknowns
+decomposition,127,127,127,16,1,1,0,1,16,Incompatible coarse-grid alignment
+decomposition,127,127,127,16,1,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,16,1,1,1,1,8,Insufficient coarse-grid unknowns
+decomposition,127,127,127,16,1,1,1,1,16,Incompatible coarse-grid alignment
+decomposition,127,127,127,16,1,1,1,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,8,2,1,0,1,16,Insufficient coarse-grid unknowns
+decomposition,127,127,127,8,2,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,8,2,1,1,1,16,Insufficient coarse-grid unknowns
+decomposition,127,127,127,8,2,1,1,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,4,4,1,0,1,32,Insufficient coarse-grid unknowns
+decomposition,127,127,127,4,4,1,1,1,32,Insufficient coarse-grid unknowns
+decomposition,127,127,127,4,2,2,0,1,32,Insufficient coarse-grid unknowns
+decomposition,127,127,127,4,2,2,1,1,32,Insufficient coarse-grid unknowns
+decomposition,127,127,127,32,1,1,0,1,8,Incompatible coarse-grid alignment
+decomposition,127,127,127,32,1,1,0,1,16,Incompatible coarse-grid alignment
+decomposition,127,127,127,32,1,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,32,1,1,1,1,8,Incompatible coarse-grid alignment
+decomposition,127,127,127,32,1,1,1,1,16,Incompatible coarse-grid alignment
+decomposition,127,127,127,32,1,1,1,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,16,2,1,0,1,8,Insufficient coarse-grid unknowns
+decomposition,127,127,127,16,2,1,0,1,16,Incompatible coarse-grid alignment
+decomposition,127,127,127,16,2,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,16,2,1,1,1,8,Insufficient coarse-grid unknowns
+decomposition,127,127,127,16,2,1,1,1,16,Incompatible coarse-grid alignment
+decomposition,127,127,127,16,2,1,1,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,8,4,1,0,1,16,Insufficient coarse-grid unknowns
+decomposition,127,127,127,8,4,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,8,4,1,1,1,16,Insufficient coarse-grid unknowns
+decomposition,127,127,127,8,4,1,1,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,8,2,2,0,1,16,Insufficient coarse-grid unknowns
+decomposition,127,127,127,8,2,2,0,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,8,2,2,1,1,16,Insufficient coarse-grid unknowns
+decomposition,127,127,127,8,2,2,1,1,32,Incompatible coarse-grid alignment
+decomposition,127,127,127,4,4,2,0,1,32,Insufficient coarse-grid unknowns
+decomposition,127,127,127,4,4,2,1,1,32,Insufficient coarse-grid unknowns
+decomposition,255,255,255,4,1,1,0,0,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,4,1,1,0,0,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,4,1,1,0,0,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,4,1,1,0,1,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,4,1,1,0,1,16,Fine unknown limit per rank exceeded
+decomposition,255,255,255,4,1,1,0,1,32,Fine unknown limit per rank exceeded
+decomposition,255,255,255,4,1,1,1,0,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,4,1,1,1,0,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,4,1,1,1,0,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,4,1,1,1,1,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,4,1,1,1,1,16,Fine unknown limit per rank exceeded
+decomposition,255,255,255,4,1,1,1,1,32,Fine unknown limit per rank exceeded
+decomposition,255,255,255,2,2,1,0,0,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,2,2,1,0,0,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,2,2,1,0,0,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,2,2,1,0,1,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,2,2,1,0,1,16,Fine unknown limit per rank exceeded
+decomposition,255,255,255,2,2,1,0,1,32,Fine unknown limit per rank exceeded
+decomposition,255,255,255,2,2,1,1,0,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,2,2,1,1,0,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,2,2,1,1,0,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,2,2,1,1,1,8,Fine unknown limit per rank exceeded
+decomposition,255,255,255,2,2,1,1,1,16,Fine unknown limit per rank exceeded
+decomposition,255,255,255,2,2,1,1,1,32,Fine unknown limit per rank exceeded
+decomposition,255,255,255,8,1,1,0,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,8,1,1,0,1,32,Insufficient coarse-grid unknowns
+decomposition,255,255,255,8,1,1,1,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,8,1,1,1,1,32,Insufficient coarse-grid unknowns
+decomposition,255,255,255,4,2,1,0,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,4,2,1,1,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,2,2,2,0,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,2,2,2,1,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,16,1,1,0,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,16,1,1,0,1,16,Insufficient coarse-grid unknowns
+decomposition,255,255,255,16,1,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,255,255,255,16,1,1,1,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,16,1,1,1,1,16,Insufficient coarse-grid unknowns
+decomposition,255,255,255,16,1,1,1,1,32,Incompatible coarse-grid alignment
+decomposition,255,255,255,8,2,1,0,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,8,2,1,0,1,32,Insufficient coarse-grid unknowns
+decomposition,255,255,255,8,2,1,1,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,8,2,1,1,1,32,Insufficient coarse-grid unknowns
+decomposition,255,255,255,4,4,1,0,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,4,4,1,1,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,4,2,2,0,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,4,2,2,1,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,32,1,1,0,1,8,Insufficient coarse-grid unknowns
+decomposition,255,255,255,32,1,1,0,1,16,Incompatible coarse-grid alignment
+decomposition,255,255,255,32,1,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,255,255,255,32,1,1,1,1,8,Insufficient coarse-grid unknowns
+decomposition,255,255,255,32,1,1,1,1,16,Incompatible coarse-grid alignment
+decomposition,255,255,255,32,1,1,1,1,32,Incompatible coarse-grid alignment
+decomposition,255,255,255,16,2,1,0,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,16,2,1,0,1,16,Insufficient coarse-grid unknowns
+decomposition,255,255,255,16,2,1,0,1,32,Incompatible coarse-grid alignment
+decomposition,255,255,255,16,2,1,1,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,16,2,1,1,1,16,Insufficient coarse-grid unknowns
+decomposition,255,255,255,16,2,1,1,1,32,Incompatible coarse-grid alignment
+decomposition,255,255,255,8,4,1,0,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,8,4,1,0,1,32,Insufficient coarse-grid unknowns
+decomposition,255,255,255,8,4,1,1,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,8,4,1,1,1,32,Insufficient coarse-grid unknowns
+decomposition,255,255,255,8,2,2,0,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,8,2,2,0,1,32,Insufficient coarse-grid unknowns
+decomposition,255,255,255,8,2,2,1,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,8,2,2,1,1,32,Insufficient coarse-grid unknowns
+decomposition,255,255,255,4,4,2,0,1,8,Coarse unknown limit exceeded
+decomposition,255,255,255,4,4,2,1,1,8,Coarse unknown limit exceeded
+spatial_convergence,127,127,127,2,2,2,0,1,64,Insufficient coarse-grid unknowns
+spatial_convergence,127,127,127,2,2,2,1,1,4,Coarse unknown limit exceeded
+spatial_convergence,127,127,127,2,2,2,1,1,64,Insufficient coarse-grid unknowns
+spatial_convergence,255,255,255,2,2,2,0,1,4,Coarse unknown limit exceeded
+spatial_convergence,255,255,255,2,2,2,0,1,8,Coarse unknown limit exceeded
+validation,63,63,63,4,2,2,0,1,16,Insufficient coarse-grid unknowns
+validation,63,63,63,4,2,2,1,1,16,Insufficient coarse-grid unknowns
+validation,63,63,63,4,4,2,0,1,16,Insufficient coarse-grid unknowns
+validation,63,63,63,4,4,2,1,1,16,Insufficient coarse-grid unknowns
+validation,127,127,127,1,1,1,0,1,4,Coarse unknown limit exceeded
+validation,127,127,127,1,1,1,1,1,4,Coarse unknown limit exceeded
+spatial_convergence,255,255,255,2,2,2,1,1,4,Coarse unknown limit exceeded
+spatial_convergence,255,255,255,2,2,2,1,1,8,Coarse unknown limit exceeded
+validation,127,127,127,2,1,1,0,1,4,Coarse unknown limit exceeded
+validation,127,127,127,2,1,1,1,1,4,Coarse unknown limit exceeded
+weak_scaling,63,63,63,1,1,1,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,63,63,63,1,1,1,1,1,64,Insufficient coarse-grid unknowns
+weak_scaling,127,63,63,2,1,1,0,1,64,Insufficient coarse-grid unknowns
+validation,127,127,127,2,2,1,0,1,4,Coarse unknown limit exceeded
+weak_scaling,127,63,63,2,1,1,1,1,64,Insufficient coarse-grid unknowns
+validation,127,127,127,2,2,1,1,1,4,Coarse unknown limit exceeded
+weak_scaling,127,127,63,2,2,1,0,1,64,Insufficient coarse-grid unknowns
+validation,127,127,127,2,2,2,0,1,4,Coarse unknown limit exceeded
+weak_scaling,127,127,63,2,2,1,1,1,64,Insufficient coarse-grid unknowns
+validation,127,127,127,2,2,2,1,1,4,Coarse unknown limit exceeded
+validation,127,127,127,4,2,2,0,1,4,Coarse unknown limit exceeded
+validation,127,127,127,4,2,2,1,1,4,Coarse unknown limit exceeded
+validation,127,127,127,4,4,2,0,1,4,Coarse unknown limit exceeded
+validation,127,127,127,4,4,2,1,1,4,Coarse unknown limit exceeded
+weak_scaling,127,127,127,2,2,2,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,127,127,127,2,2,2,1,1,64,Insufficient coarse-grid unknowns
+weak_scaling,255,127,127,4,2,2,0,1,8,Coarse unknown limit exceeded
+weak_scaling,255,127,127,4,2,2,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,255,127,127,4,2,2,1,1,8,Coarse unknown limit exceeded
+weak_scaling,255,127,127,4,2,2,1,1,64,Insufficient coarse-grid unknowns
+weak_scaling,255,255,127,4,4,2,0,1,8,Coarse unknown limit exceeded
+weak_scaling,255,255,127,4,4,2,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,255,255,127,4,4,2,1,1,8,Coarse unknown limit exceeded
+weak_scaling,255,255,127,4,4,2,1,1,64,Insufficient coarse-grid unknowns
+weak_scaling,255,255,255,4,4,4,0,1,8,Coarse unknown limit exceeded
+weak_scaling,255,255,255,4,4,4,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,255,255,255,4,4,4,1,1,8,Coarse unknown limit exceeded
+weak_scaling,255,255,255,4,4,4,1,1,64,Insufficient coarse-grid unknowns
+weak_scaling,511,255,255,8,4,4,0,1,8,Coarse unknown limit exceeded
+weak_scaling,511,255,255,8,4,4,0,1,16,Coarse unknown limit exceeded
+weak_scaling,511,255,255,8,4,4,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,511,255,255,8,4,4,1,1,8,Coarse unknown limit exceeded
+weak_scaling,511,255,255,8,4,4,1,1,16,Coarse unknown limit exceeded
+weak_scaling,511,255,255,8,4,4,1,1,64,Insufficient coarse-grid unknowns
+performance,31,31,31,1,1,1,0,1,32,Insufficient coarse-grid unknowns
+performance,31,31,31,1,1,1,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,1,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,1,1,1,1,1,32,Insufficient coarse-grid unknowns
+performance,31,31,31,1,1,1,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,1,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,0,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,1,1,0,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,1,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,1,1,1,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,0,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,2,1,0,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,1,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,2,1,1,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,1,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,0,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,2,2,0,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,1,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,2,2,1,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,0,1,8,Insufficient coarse-grid unknowns
+performance,31,31,31,4,2,2,0,1,16,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,0,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,1,1,8,Insufficient coarse-grid unknowns
+performance,31,31,31,4,2,2,1,1,16,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,1,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,1,1,1,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,1,1,1,0,1,64,Insufficient coarse-grid unknowns
+performance,63,63,63,1,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,1,1,1,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,1,1,1,1,1,64,Insufficient coarse-grid unknowns
+performance,63,63,63,1,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,1,1,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,1,1,0,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,1,1,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,1,1,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,1,1,1,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,1,1,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,1,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,2,1,0,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,2,1,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,1,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,1,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,2,1,1,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,2,1,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,1,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,2,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,2,2,0,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,2,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,2,2,1,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,2,2,0,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,2,2,0,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,2,2,1,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,2,2,1,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,4,2,0,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,4,2,0,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,4,2,1,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,4,2,1,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,4,4,0,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,4,4,0,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,4,4,1,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,4,4,1,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,1,1,1,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,1,1,1,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,1,1,1,0,1,128,Insufficient coarse-grid unknowns
+performance,127,127,127,1,1,1,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,1,1,1,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,1,1,1,1,1,128,Insufficient coarse-grid unknowns
+performance,127,127,127,2,1,1,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,1,1,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,1,1,0,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,1,1,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,1,1,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,1,1,1,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,2,1,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,2,1,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,2,1,0,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,2,1,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,2,1,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,2,1,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,2,1,1,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,2,1,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,2,2,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,2,2,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,2,2,0,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,2,2,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,2,2,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,2,2,1,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,2,2,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,2,2,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,2,2,0,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,2,2,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,2,2,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,2,2,1,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,2,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,4,2,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,4,2,0,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,4,2,0,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,2,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,2,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,4,2,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,4,2,1,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,4,2,1,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,2,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,4,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,4,4,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,4,4,0,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,4,4,0,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,4,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,4,4,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,4,4,1,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,4,4,1,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,4,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,8,4,4,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,8,4,4,0,1,16,Insufficient coarse-grid unknowns
+performance,127,127,127,8,4,4,0,1,32,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,0,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,8,4,4,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,8,4,4,1,1,16,Insufficient coarse-grid unknowns
+performance,127,127,127,8,4,4,1,1,32,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,1,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,1,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,2,2,2,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,0,1,8,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,0,1,128,Insufficient coarse-grid unknowns
+performance,255,255,255,2,2,2,1,1,2,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,1,1,4,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,1,1,8,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,1,1,128,Insufficient coarse-grid unknowns
+performance,255,255,255,4,2,2,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,0,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,0,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,4,2,2,1,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,1,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,1,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,1,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,4,4,2,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,0,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,0,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,4,2,0,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,4,4,2,1,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,1,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,1,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,1,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,4,2,1,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,4,4,4,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,4,4,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,4,4,0,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,4,4,0,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,4,4,4,1,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,4,4,1,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,4,4,1,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,4,4,1,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,4,4,1,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,8,4,4,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,8,4,4,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,8,4,4,0,1,8,Coarse unknown limit exceeded
+performance,255,255,255,8,4,4,0,1,32,Insufficient coarse-grid unknowns
+performance,255,255,255,8,4,4,0,1,64,Incompatible coarse-grid alignment
+performance,255,255,255,8,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,8,4,4,1,1,2,Coarse unknown limit exceeded
+performance,255,255,255,8,4,4,1,1,4,Coarse unknown limit exceeded
+performance,255,255,255,8,4,4,1,1,8,Coarse unknown limit exceeded
+performance,31,31,31,1,1,1,0,1,32,Insufficient coarse-grid unknowns
+performance,31,31,31,1,1,1,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,1,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,1,1,1,1,1,32,Insufficient coarse-grid unknowns
+performance,31,31,31,1,1,1,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,1,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,0,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,1,1,0,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,1,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,1,1,1,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,0,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,2,1,0,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,1,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,2,1,1,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,1,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,0,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,2,2,0,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,1,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,2,2,1,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,0,1,8,Insufficient coarse-grid unknowns
+performance,31,31,31,4,2,2,0,1,16,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,0,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,1,1,8,Insufficient coarse-grid unknowns
+performance,31,31,31,4,2,2,1,1,16,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,1,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,1,1,1,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,1,1,1,0,1,64,Insufficient coarse-grid unknowns
+performance,63,63,63,1,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,1,1,1,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,1,1,1,1,1,64,Insufficient coarse-grid unknowns
+performance,63,63,63,1,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,1,1,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,1,1,0,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,1,1,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,1,1,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,1,1,1,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,1,1,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,1,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,2,1,0,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,2,1,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,1,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,1,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,2,1,1,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,2,1,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,1,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,2,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,2,2,0,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,2,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,2,2,1,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,2,2,0,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,2,2,0,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,2,2,1,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,2,2,1,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,4,2,0,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,4,2,0,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,4,2,1,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,4,2,1,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,4,4,0,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,4,4,0,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,4,4,1,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,4,4,1,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,1,1,1,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,1,1,1,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,1,1,1,0,1,128,Insufficient coarse-grid unknowns
+performance,127,127,127,1,1,1,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,1,1,1,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,1,1,1,1,1,128,Insufficient coarse-grid unknowns
+performance,127,127,127,2,1,1,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,1,1,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,1,1,0,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,1,1,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,1,1,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,1,1,1,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,2,1,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,2,1,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,2,1,0,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,2,1,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,2,1,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,2,1,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,2,1,1,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,2,1,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,2,2,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,2,2,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,2,2,0,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,2,2,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,2,2,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,2,2,1,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,2,2,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,2,2,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,2,2,0,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,2,2,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,2,2,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,2,2,1,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,2,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,4,2,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,4,2,0,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,4,2,0,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,2,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,2,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,4,2,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,4,2,1,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,4,2,1,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,2,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,4,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,4,4,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,4,4,0,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,4,4,0,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,4,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,4,4,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,4,4,1,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,4,4,1,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,4,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,8,4,4,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,8,4,4,0,1,16,Insufficient coarse-grid unknowns
+performance,127,127,127,8,4,4,0,1,32,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,0,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,8,4,4,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,8,4,4,1,1,16,Insufficient coarse-grid unknowns
+performance,127,127,127,8,4,4,1,1,32,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,1,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,1,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,2,2,2,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,0,1,8,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,0,1,128,Insufficient coarse-grid unknowns
+performance,255,255,255,2,2,2,1,1,2,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,1,1,4,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,1,1,8,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,1,1,128,Insufficient coarse-grid unknowns
+performance,255,255,255,4,2,2,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,0,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,0,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,4,2,2,1,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,1,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,1,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,1,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,4,4,2,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,0,1,8,Coarse unknown limit exceeded
+performance,31,31,31,1,1,1,0,1,32,Insufficient coarse-grid unknowns
+performance,31,31,31,1,1,1,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,1,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,1,1,1,1,1,32,Insufficient coarse-grid unknowns
+performance,31,31,31,1,1,1,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,1,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,0,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,1,1,0,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,1,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,1,1,1,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,0,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,2,1,0,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,1,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,2,1,1,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,1,1,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,0,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,2,2,0,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,1,1,16,Insufficient coarse-grid unknowns
+performance,31,31,31,2,2,2,1,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,2,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,0,1,8,Insufficient coarse-grid unknowns
+performance,31,31,31,4,2,2,0,1,16,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,0,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,1,1,8,Insufficient coarse-grid unknowns
+performance,31,31,31,4,2,2,1,1,16,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,1,1,32,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,31,31,31,4,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,1,1,1,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,1,1,1,0,1,64,Insufficient coarse-grid unknowns
+performance,63,63,63,1,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,1,1,1,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,1,1,1,1,1,64,Insufficient coarse-grid unknowns
+performance,63,63,63,1,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,1,1,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,1,1,0,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,1,1,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,1,1,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,1,1,1,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,1,1,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,1,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,2,1,0,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,2,1,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,1,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,1,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,2,1,1,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,2,1,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,1,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,2,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,2,2,0,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,2,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,2,2,2,1,1,32,Insufficient coarse-grid unknowns
+performance,63,63,63,2,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,2,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,2,2,0,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,2,2,0,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,2,2,1,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,2,2,1,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,4,2,0,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,4,2,0,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,4,2,1,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,4,2,1,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,2,1,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,0,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,4,4,0,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,4,4,0,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,0,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,1,1,2,Coarse unknown limit exceeded
+performance,63,63,63,4,4,4,1,1,16,Insufficient coarse-grid unknowns
+performance,63,63,63,4,4,4,1,1,32,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,1,1,64,Incompatible coarse-grid alignment
+performance,63,63,63,4,4,4,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,1,1,1,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,1,1,1,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,1,1,1,0,1,128,Insufficient coarse-grid unknowns
+performance,127,127,127,1,1,1,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,1,1,1,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,1,1,1,1,1,128,Insufficient coarse-grid unknowns
+performance,127,127,127,2,1,1,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,1,1,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,1,1,0,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,1,1,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,1,1,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,1,1,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,1,1,1,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,1,1,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,2,1,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,2,1,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,2,1,0,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,2,1,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,2,1,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,2,1,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,2,1,1,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,2,1,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,2,2,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,2,2,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,2,2,0,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,2,2,2,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,2,2,2,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,2,2,2,1,1,64,Insufficient coarse-grid unknowns
+performance,127,127,127,2,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,2,2,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,2,2,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,2,2,0,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,2,2,0,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,2,2,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,2,2,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,2,2,1,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,2,2,1,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,2,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,4,2,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,4,2,0,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,4,2,0,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,2,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,2,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,4,2,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,4,2,1,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,4,2,1,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,2,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,4,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,4,4,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,4,4,0,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,4,4,0,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,4,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,4,4,4,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,4,4,4,1,1,32,Insufficient coarse-grid unknowns
+performance,127,127,127,4,4,4,1,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,4,4,4,1,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,0,1,2,Coarse unknown limit exceeded
+performance,127,127,127,8,4,4,0,1,4,Coarse unknown limit exceeded
+performance,127,127,127,8,4,4,0,1,16,Insufficient coarse-grid unknowns
+performance,127,127,127,8,4,4,0,1,32,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,0,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,1,1,2,Coarse unknown limit exceeded
+performance,127,127,127,8,4,4,1,1,4,Coarse unknown limit exceeded
+performance,127,127,127,8,4,4,1,1,16,Insufficient coarse-grid unknowns
+performance,127,127,127,8,4,4,1,1,32,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,1,1,64,Incompatible coarse-grid alignment
+performance,127,127,127,8,4,4,1,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,2,2,2,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,0,1,8,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,0,1,128,Insufficient coarse-grid unknowns
+performance,255,255,255,2,2,2,1,1,2,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,1,1,4,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,1,1,8,Coarse unknown limit exceeded
+performance,255,255,255,2,2,2,1,1,128,Insufficient coarse-grid unknowns
+performance,255,255,255,4,2,2,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,0,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,0,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,2,2,0,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,4,2,2,1,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,1,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,1,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,2,2,1,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,2,2,1,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,4,4,2,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,0,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,0,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,4,2,0,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,4,4,2,1,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,1,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,1,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,4,2,1,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,4,2,1,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,4,4,4,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,4,4,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,4,4,0,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,4,4,0,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,4,4,4,1,1,2,Coarse unknown limit exceeded
+performance,255,255,255,4,4,4,1,1,4,Coarse unknown limit exceeded
+performance,255,255,255,4,4,4,1,1,8,Coarse unknown limit exceeded
+performance,255,255,255,4,4,4,1,1,64,Insufficient coarse-grid unknowns
+performance,255,255,255,4,4,4,1,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,8,4,4,0,1,2,Coarse unknown limit exceeded
+performance,255,255,255,8,4,4,0,1,4,Coarse unknown limit exceeded
+performance,255,255,255,8,4,4,0,1,8,Coarse unknown limit exceeded
+performance,255,255,255,8,4,4,0,1,32,Insufficient coarse-grid unknowns
+performance,255,255,255,8,4,4,0,1,64,Incompatible coarse-grid alignment
+performance,255,255,255,8,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,255,255,255,8,4,4,1,1,2,Coarse unknown limit exceeded
+performance,255,255,255,8,4,4,1,1,4,Coarse unknown limit exceeded
+performance,255,255,255,8,4,4,1,1,8,Coarse unknown limit exceeded
+performance,255,255,255,8,4,4,1,1,32,Insufficient coarse-grid unknowns
+performance,255,255,255,8,4,4,1,1,64,Incompatible coarse-grid alignment
+performance,255,255,255,8,4,4,1,1,128,Incompatible coarse-grid alignment
+performance,511,511,511,4,4,4,0,1,2,Coarse unknown limit exceeded
+performance,511,511,511,4,4,4,0,1,4,Coarse unknown limit exceeded
+performance,511,511,511,4,4,4,0,1,8,Coarse unknown limit exceeded
+performance,511,511,511,4,4,4,0,1,16,Coarse unknown limit exceeded
+performance,511,511,511,4,4,4,0,1,128,Insufficient coarse-grid unknowns
+performance,511,511,511,4,4,4,1,1,2,Coarse unknown limit exceeded
+performance,511,511,511,4,4,4,1,1,4,Coarse unknown limit exceeded
+performance,511,511,511,4,4,4,1,1,8,Coarse unknown limit exceeded
+performance,511,511,511,4,4,4,1,1,16,Coarse unknown limit exceeded
+performance,511,511,511,4,4,4,1,1,128,Insufficient coarse-grid unknowns
+performance,511,511,511,8,4,4,0,1,2,Coarse unknown limit exceeded
+performance,511,511,511,8,4,4,0,1,4,Coarse unknown limit exceeded
+performance,511,511,511,8,4,4,0,1,8,Coarse unknown limit exceeded
+performance,511,511,511,8,4,4,0,1,16,Coarse unknown limit exceeded
+performance,511,511,511,8,4,4,0,1,64,Insufficient coarse-grid unknowns
+performance,511,511,511,8,4,4,0,1,128,Incompatible coarse-grid alignment
+performance,511,511,511,8,4,4,1,1,2,Coarse unknown limit exceeded
+performance,511,511,511,8,4,4,1,1,4,Coarse unknown limit exceeded
+performance,511,511,511,8,4,4,1,1,8,Coarse unknown limit exceeded
+performance,511,511,511,8,4,4,1,1,16,Coarse unknown limit exceeded
+performance,511,511,511,8,4,4,1,1,64,Insufficient coarse-grid unknowns
+performance,511,511,511,8,4,4,1,1,128,Incompatible coarse-grid alignment
+weak_scaling,63,63,63,1,1,1,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,63,63,63,1,1,1,1,1,64,Insufficient coarse-grid unknowns
+weak_scaling,127,63,63,2,1,1,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,127,63,63,2,1,1,1,1,64,Insufficient coarse-grid unknowns
+weak_scaling,127,127,63,2,2,1,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,127,127,63,2,2,1,1,1,64,Insufficient coarse-grid unknowns
+weak_scaling,127,127,127,2,2,2,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,127,127,127,2,2,2,1,1,64,Insufficient coarse-grid unknowns
+weak_scaling,255,127,127,4,2,2,0,1,8,Coarse unknown limit exceeded
+weak_scaling,255,127,127,4,2,2,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,255,127,127,4,2,2,1,1,8,Coarse unknown limit exceeded
+weak_scaling,255,127,127,4,2,2,1,1,64,Insufficient coarse-grid unknowns
+weak_scaling,255,255,127,4,4,2,0,1,8,Coarse unknown limit exceeded
+weak_scaling,255,255,127,4,4,2,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,255,255,127,4,4,2,1,1,8,Coarse unknown limit exceeded
+weak_scaling,255,255,127,4,4,2,1,1,64,Insufficient coarse-grid unknowns
+weak_scaling,255,255,255,4,4,4,0,1,8,Coarse unknown limit exceeded
+weak_scaling,255,255,255,4,4,4,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,255,255,255,4,4,4,1,1,8,Coarse unknown limit exceeded
+weak_scaling,255,255,255,4,4,4,1,1,64,Insufficient coarse-grid unknowns
+weak_scaling,511,255,255,8,4,4,0,1,8,Coarse unknown limit exceeded
+weak_scaling,511,255,255,8,4,4,0,1,16,Coarse unknown limit exceeded
+weak_scaling,511,255,255,8,4,4,0,1,64,Insufficient coarse-grid unknowns
+weak_scaling,511,255,255,8,4,4,1,1,8,Coarse unknown limit exceeded
+weak_scaling,511,255,255,8,4,4,1,1,16,Coarse unknown limit exceeded
+weak_scaling,511,255,255,8,4,4,1,1,64,Insufficient coarse-grid unknowns
