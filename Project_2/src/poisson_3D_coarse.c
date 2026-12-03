@@ -2,6 +2,25 @@
 
 #include <stddef.h>
 #include <stdlib.h>
+
+// Lapack functions
+extern void dpotrf_(const char *uplo, const int *n, double *a, const int *lda,
+                    int *info);
+
+extern void dpotri_(const char *uplo, const int *n, double *a, const int *lda,
+                    int *info);
+static CoarseTimers coarse_timers = {0};
+static CoarseSetupTimers coarse_setup_timers = {0};
+
+void coarse_setup_reset_timers(void) {
+  coarse_setup_timers = (CoarseSetupTimers){0};
+}
+
+CoarseSetupTimers coarse_setup_get_timers(void) { return coarse_setup_timers; }
+void coarse_reset_timers(void) { coarse_timers = (CoarseTimers){0}; }
+
+CoarseTimers coarse_get_timers(void) { return coarse_timers; }
+
 int coarse_setup(CoarseGrid3D *coarse, const Grid3D *fine, int s,
                  const int pdims[3], const int pcoords[3]) {
   if (s < 2)
@@ -39,10 +58,15 @@ double interpolation_weight(int i, int I, int s) {
 
 void apply_J(double *vf, double *vc, const Grid3D *fine,
              const CoarseGrid3D *coarse) {
+  double t0 = comm_wtime();
   const Grid3D *cg = &coarse->grid;
   const int s = coarse->s;
 
+  double tc = comm_wtime();
+
   comm_transfer(vc, cg->nx, cg->ny, cg->nz, 0);
+
+  coarse_timers.time_J_comm += comm_wtime() - tc;
 
   for (int k = 1; k <= fine->nz; ++k)
     for (int j = 1; j <= fine->ny; ++j)
@@ -87,10 +111,12 @@ void apply_J(double *vf, double *vc, const Grid3D *fine,
 
         vf[lf] = value;
       }
+  coarse_timers.time_J += comm_wtime() - t0;
 }
 
 void apply_JT(double *vc, const double *vf, const Grid3D *fine,
               const CoarseGrid3D *coarse) {
+  double t0 = comm_wtime();
   const Grid3D *cg = &coarse->grid;
   const int s = coarse->s;
 
@@ -141,7 +167,13 @@ void apply_JT(double *vc, const double *vf, const Grid3D *fine,
               vc[lc] += weight * vf[lf];
             }
       }
+  double tc = comm_wtime();
+
   comm_transfer(vc, cg->nx, cg->ny, cg->nz, 1);
+
+  coarse_timers.time_JT_comm += comm_wtime() - tc;
+
+  coarse_timers.time_JT += comm_wtime() - t0;
 }
 
 void coarse_ax(double *wc, double *vc, double *vf, double *wf,
@@ -165,6 +197,9 @@ static int coarse_global_index(int i, int j, int k, const Grid3D *g) {
 
 double *construct_Ac_inverse(const Grid3D *fine, const CoarseGrid3D *coarse,
                              int rank) {
+  double t_total = comm_wtime();
+  double t0 = comm_wtime();
+  double tc;
   const Grid3D *cg = &coarse->grid;
 
   // Number of global coarse unknowns
@@ -209,7 +244,8 @@ double *construct_Ac_inverse(const Grid3D *fine, const CoarseGrid3D *coarse,
                    ? 1.0
                    : 0.0))
     goto failure;
-
+  coarse_setup_timers.time_allocation += comm_wtime() - t0;
+  t0 = comm_wtime();
   // Construct Ac column by column
   for (int col = 0; col < Nc; ++col) {
     for (size_t l = 0; l < nc; ++l)
@@ -245,8 +281,12 @@ double *construct_Ac_inverse(const Grid3D *fine, const CoarseGrid3D *coarse,
         }
 
     // Assemble column on rank 0
+    tc = comm_wtime();
+
     MPI_Reduce(column, global_column, Nc, MPI_DOUBLE, MPI_SUM, 0,
                MPI_COMM_WORLD);
+
+    coarse_setup_timers.time_assembly_comm += comm_wtime() - tc;
 
     // Store in column-major format for LAPACK
     if (rank == 0)
@@ -254,22 +294,40 @@ double *construct_Ac_inverse(const Grid3D *fine, const CoarseGrid3D *coarse,
         Ac[(size_t)col * Nc + row] = global_column[row];
   }
 
+  coarse_setup_timers.time_assembly += comm_wtime() - t0;
+
   // Invert Ac on rank 0
   int info = 0;
 
   if (rank == 0) {
     char uplo = 'L';
 
+    // Cholesky factorization
+    t0 = comm_wtime();
+
     dpotrf_(&uplo, &Nc, Ac, &Nc, &info);
 
-    if (info == 0)
+    coarse_setup_timers.time_factorization += comm_wtime() - t0;
+
+    // Matrix inversion
+    if (info == 0) {
+      t0 = comm_wtime();
+
       dpotri_(&uplo, &Nc, Ac, &Nc, &info);
 
-    // LAPACK only computes the lower triangle
-    if (info == 0)
+      coarse_setup_timers.time_inversion += comm_wtime() - t0;
+    }
+
+    // Complete the upper triangle
+    if (info == 0) {
+      t0 = comm_wtime();
+
       for (int col = 0; col < Nc; ++col)
         for (int row = 0; row < col; ++row)
           Ac[(size_t)col * Nc + row] = Ac[(size_t)row * Nc + col];
+
+      coarse_setup_timers.time_symmetry += comm_wtime() - t0;
+    }
   }
 
   MPI_Bcast(&info, 1, MPI_INT, 0, MPI_COMM_WORLD);
@@ -278,12 +336,17 @@ double *construct_Ac_inverse(const Grid3D *fine, const CoarseGrid3D *coarse,
     goto failure;
 
   // Distribute the rows of Ac inverse
+  t0 = comm_wtime();
   for (int col = 0; col < Nc; ++col) {
     if (rank == 0)
       for (int row = 0; row < Nc; ++row)
         global_column[row] = Ac[(size_t)col * Nc + row];
 
+    tc = comm_wtime();
+
     MPI_Bcast(global_column, Nc, MPI_DOUBLE, 0, MPI_COMM_WORLD);
+
+    coarse_setup_timers.time_distribution_comm += comm_wtime() - tc;
 
     size_t row = 0;
 
@@ -297,6 +360,9 @@ double *construct_Ac_inverse(const Grid3D *fine, const CoarseGrid3D *coarse,
           ++row;
         }
   }
+  coarse_setup_timers.time_distribution += comm_wtime() - t0;
+
+  t0 = comm_wtime();
 
   free(Ac);
   free(vf);
@@ -305,6 +371,10 @@ double *construct_Ac_inverse(const Grid3D *fine, const CoarseGrid3D *coarse,
   free(wc);
   free(column);
   free(global_column);
+
+  coarse_setup_timers.time_cleanup += comm_wtime() - t0;
+
+  coarse_setup_timers.time_total += comm_wtime() - t_total;
 
   return Ac_inv;
 
@@ -324,6 +394,7 @@ failure:
 
 void apply_Ac_inverse(double *ec, const double *rc, const double *Ac_inv,
                       const CoarseGrid3D *coarse) {
+  double t0 = comm_wtime();
   const Grid3D *cg = &coarse->grid;
 
   int Nc = cg->global_nx * cg->global_ny * cg->global_nz;
@@ -345,8 +416,12 @@ void apply_Ac_inverse(double *ec, const double *rc, const double *Ac_inv,
       }
 
   // Assemble the complete coarse residual on every rank
+  double tc = comm_wtime();
+
   MPI_Allreduce(MPI_IN_PLACE, global_rc, Nc, MPI_DOUBLE, MPI_SUM,
                 MPI_COMM_WORLD);
+
+  coarse_timers.time_Ac_inverse_comm += comm_wtime() - tc;
 
   // Apply locally owned rows of Ac inverse
   size_t row = 0;
@@ -367,6 +442,7 @@ void apply_Ac_inverse(double *ec, const double *rc, const double *Ac_inv,
       }
 
   free(global_rc);
+  coarse_timers.time_Ac_inverse += comm_wtime() - t0;
 }
 
 void apply_coarse_correction(double *z, const double *r, double *rc, double *ec,
@@ -377,7 +453,7 @@ void apply_coarse_correction(double *z, const double *r, double *rc, double *ec,
   apply_Ac_inverse(ec, rc, Ac_inv, coarse);
 
   apply_J(correction, ec, fine, coarse);
-
+  double t0 = comm_wtime();
   for (int k = 1; k <= fine->nz; ++k)
     for (int j = 1; j <= fine->ny; ++j)
       for (int i = 1; i <= fine->nx; ++i) {
@@ -385,4 +461,5 @@ void apply_coarse_correction(double *z, const double *r, double *rc, double *ec,
 
         z[l] += correction[l];
       }
+  coarse_timers.time_addition += comm_wtime() - t0;
 }
