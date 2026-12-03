@@ -13,6 +13,8 @@ typedef struct {
 
 typedef struct {
   int overlap;
+  int coarse_correction;
+  int coarsening_factor;
 } SolverOptions;
 
 typedef struct {
@@ -54,9 +56,10 @@ void add2s2(double *x, const double *y, double a, const Grid3D *g);
 
 void apply_preconditioner(double *z, const double *r, const Grid3D *g);
 
+struct CoarseGrid3D;
 int jpcg_solve(double *x, const double *b, const Grid3D *g,
-               const SolverOptions *options, HaloExchange3D *halo, int maxit,
-               double *tol, int rank);
+               const SolverOptions *options, HaloExchange3D *halo,
+               struct CoarseGrid3D *coarse, int maxit, double *tol, int rank);
 void solver_reset_timers(void);
 
 SolverTimers solver_get_timers(void);

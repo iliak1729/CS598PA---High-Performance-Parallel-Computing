@@ -1,10 +1,10 @@
 #include "poisson_3D_par.h"
+#include "poisson_3D_coarse.h"
 #include "poisson_3D_comm.h"
 #include <math.h>
 #include <stddef.h>
 #include <stdio.h>
 #include <stdlib.h>
-
 #define PI 3.14159265358979323846
 
 #define IDX(i, j, k) (((size_t)(k) * (g->ny + 2) + (j)) * (g->nx + 2) + (i))
@@ -233,8 +233,8 @@ void apply_preconditioner(double *z, const double *r, const Grid3D *g) {
 }
 
 int jpcg_solve(double *x, const double *b, const Grid3D *g,
-               const SolverOptions *options, HaloExchange3D *halo, int maxit,
-               double *tol, int rank) {
+               const SolverOptions *options, HaloExchange3D *halo,
+               CoarseGrid3D *coarse, int maxit, double *tol, int rank) {
   double t_init = comm_wtime();
   size_t n = ((size_t)g->nx + 2) * ((size_t)g->ny + 2) * ((size_t)g->nz + 2);
 
@@ -290,8 +290,19 @@ int jpcg_solve(double *x, const double *b, const Grid3D *g,
   double rho_old = 0.0;
 
   for (int iter = 1; iter <= maxit; ++iter) {
-    /* z = M^{-1} r */
+    /* z = D^{-1} r */
     apply_preconditioner(z, r, g);
+
+    /* z = z + J Ac^{-1} JT r */
+    if (options->coarse_correction) {
+
+      double tc = comm_wtime();
+
+      apply_coarse_correction(z, r, coarse->rc, coarse->ec, coarse->correction,
+                              coarse->Ac_inv, g, coarse);
+
+      solver_timers.time_preconditioner += comm_wtime() - tc;
+    }
 
     double rho = grid_dot_product(r, z, g);
 
@@ -419,10 +430,10 @@ int main(int argc, char **argv) {
   int pz = 1;
 
   SolverOptions options = {
-      .overlap = 0,
-  };
+      .overlap = 0, .coarse_correction = 0, .coarsening_factor = 8};
 
-  if (argc == 7 || argc == 8) {
+  if (argc == 7 || argc == 8 || argc == 9 || argc == 10) {
+
     global_nx = atoi(argv[1]);
     global_ny = atoi(argv[2]);
     global_nz = atoi(argv[3]);
@@ -431,18 +442,29 @@ int main(int argc, char **argv) {
     py = atoi(argv[5]);
     pz = atoi(argv[6]);
 
-    if (argc == 8) {
+    if (argc >= 8)
       options.overlap = atoi(argv[7]);
-    }
+
+    if (argc >= 9)
+      options.coarse_correction = atoi(argv[8]);
+
+    if (argc >= 10)
+      options.coarsening_factor = atoi(argv[9]);
 
   } else if (argc != 1) {
-    fprintf(stderr, "Usage: %s [Nx Ny Nz Px Py Pz [overlap]]\n", argv[0]);
+    fprintf(stderr,
+            "Usage: %s [Nx Ny Nz Px Py Pz "
+            "[overlap [coarse [s]]]]\n",
+            argv[0]);
 
     return EXIT_FAILURE;
   }
 
-  if (options.overlap != 0 && options.overlap != 1) {
-    fprintf(stderr, "Invalid overlap option.\n");
+  if ((options.overlap != 0 && options.overlap != 1) ||
+      (options.coarse_correction != 0 && options.coarse_correction != 1) ||
+      options.coarsening_factor < 2) {
+
+    fprintf(stderr, "Invalid solver options.\n");
     return EXIT_FAILURE;
   }
   // Initialize MPI with requested decomposition
@@ -464,6 +486,59 @@ int main(int argc, char **argv) {
 
   setup_par_domains(&grid, global_nx, global_ny, global_nz, pdims, pcoords);
 
+  CoarseGrid3D coarse = {0};
+
+  double coarse_setup_time = 0.0;
+
+  if (options.coarse_correction) {
+
+    comm_sync();
+    double tc = comm_wtime();
+
+    int status =
+        coarse_setup(&coarse, &grid, options.coarsening_factor, pdims, pcoords);
+
+    if (comm_max(status != 0 ? 1.0 : 0.0)) {
+      if (rank == 0)
+        fprintf(stderr, "Invalid coarse-grid configuration.\n");
+
+      comm_finalize();
+      return EXIT_FAILURE;
+    }
+
+    const Grid3D *cg = &coarse.grid;
+
+    size_t nc =
+        ((size_t)cg->nx + 2) * ((size_t)cg->ny + 2) * ((size_t)cg->nz + 2);
+
+    size_t nf =
+        ((size_t)grid.nx + 2) * ((size_t)grid.ny + 2) * ((size_t)grid.nz + 2);
+
+    coarse.Ac_inv = construct_Ac_inverse(&grid, &coarse, rank);
+
+    coarse.rc = calloc(nc, sizeof(double));
+    coarse.ec = calloc(nc, sizeof(double));
+    coarse.correction = calloc(nf, sizeof(double));
+
+    if (comm_max(
+            (!coarse.Ac_inv || !coarse.rc || !coarse.ec || !coarse.correction)
+                ? 1.0
+                : 0.0)) {
+
+      if (rank == 0)
+        fprintf(stderr, "Coarse-grid allocation failed.\n");
+
+      free(coarse.Ac_inv);
+      free(coarse.rc);
+      free(coarse.ec);
+      free(coarse.correction);
+
+      comm_finalize();
+      return EXIT_FAILURE;
+    }
+
+    coarse_setup_time = comm_max(comm_wtime() - tc);
+  }
   // Local dimensions
   int nx = grid.nx;
   int ny = grid.ny;
@@ -506,7 +581,8 @@ int main(int argc, char **argv) {
 
   double t0 = comm_wtime();
 
-  int iterations = jpcg_solve(u, f, &grid, &options, &halo, maxit, &tol, rank);
+  int iterations =
+      jpcg_solve(u, f, &grid, &options, &halo, &coarse, maxit, &tol, rank);
 
   // Local elapsed solve time
   double elapsed_local = comm_wtime() - t0;
@@ -602,6 +678,19 @@ int main(int argc, char **argv) {
     printf("====================================\n");
     printf("Overlap requested:       %s\n",
            options.overlap ? "Enabled" : "Disabled");
+    printf("Coarse correction: %s\n",
+           options.coarse_correction ? "Enabled" : "Disabled");
+
+    if (options.coarse_correction) {
+      printf("Coarsening factor: %d\n", coarse.s);
+
+      printf("Coarse grid:       %d x %d x %d\n", coarse.grid.global_nx,
+             coarse.grid.global_ny, coarse.grid.global_nz);
+
+      printf("Coarse setup time: %.9e s\n", coarse_setup_time);
+
+      printf("Solve + setup:     %.9e s\n", elapsed + coarse_setup_time);
+    }
     // ============================================================
     // Performance breakdown
     // ============================================================
@@ -730,6 +819,10 @@ int main(int argc, char **argv) {
   if (options.overlap) {
     comm_exchange_free(&halo);
   }
+  free(coarse.Ac_inv);
+  free(coarse.rc);
+  free(coarse.ec);
+  free(coarse.correction);
   comm_finalize();
 
   return iterations < 0 ? EXIT_FAILURE : EXIT_SUCCESS;

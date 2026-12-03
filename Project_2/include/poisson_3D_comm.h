@@ -57,4 +57,6 @@ void comm_reset_timers(void);
 
 CommTimers comm_get_timers(void);
 
+void comm_transfer(double *u, int nx, int ny, int nz, int transpose);
+
 #endif

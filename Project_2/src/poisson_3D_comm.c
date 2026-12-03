@@ -462,3 +462,96 @@ void comm_exchange_finish(double *u, HaloExchange3D *halo) {
 void comm_reset_timers(void) { timers = (CommTimers){0}; }
 
 CommTimers comm_get_timers(void) { return timers; }
+
+void comm_transfer(double *u, int nx, int ny, int nz, int transpose) {
+  int n[3] = {nx, ny, nz};
+
+  // Maximum number of values exchanged in any direction
+  size_t capacity = (size_t)ny * nz;
+
+  size_t cy = ((size_t)nx + 2) * nz;
+  size_t cz = ((size_t)nx + 2) * (ny + 2);
+
+  if (cy > capacity)
+    capacity = cy;
+
+  if (cz > capacity)
+    capacity = cz;
+
+  double *send = malloc(capacity * sizeof(double));
+  double *recv = malloc(capacity * sizeof(double));
+
+  if (!send || !recv)
+    MPI_Abort(cart_comm, 1);
+
+  for (int step = 0; step < 3; ++step) {
+    // Reverse direction order for transpose communication
+    int d = transpose ? 2 - step : step;
+
+    int lo[3] = {1, 1, 1};
+    int hi[3] = {nx, ny, nz};
+
+    // Include ghost nodes from earlier forward exchanges
+    for (int q = 0; q < d; ++q) {
+      lo[q] = 0;
+      hi[q] = n[q] + 1;
+    }
+
+    for (int side = 0; side < 2; ++side) {
+      int dest = neighbors[2 * d + side];
+      int source = neighbors[2 * d + (1 - side)];
+
+      int owned_send = side == 0 ? 1 : n[d];
+      int ghost_send = side == 0 ? 0 : n[d] + 1;
+
+      int owned_recv = side == 0 ? n[d] : 1;
+      int ghost_recv = side == 0 ? n[d] + 1 : 0;
+
+      int send_plane = transpose ? ghost_send : owned_send;
+      int recv_plane = transpose ? owned_recv : ghost_recv;
+
+      // Pack sending plane
+      lo[d] = hi[d] = send_plane;
+
+      int count = 0;
+
+      for (int k = lo[2]; k <= hi[2]; ++k)
+        for (int j = lo[1]; j <= hi[1]; ++j)
+          for (int i = lo[0]; i <= hi[0]; ++i) {
+            size_t l = IDX(i, j, k);
+
+            send[count++] = u[l];
+
+            if (transpose)
+              u[l] = 0.0;
+          }
+
+      MPI_Sendrecv(send, count, MPI_DOUBLE, dest, 100 + 2 * d + side, recv,
+                   count, MPI_DOUBLE, source, 100 + 2 * d + side, cart_comm,
+                   MPI_STATUS_IGNORE);
+
+      // Unpack receiving plane
+      lo[d] = hi[d] = recv_plane;
+
+      count = 0;
+
+      for (int k = lo[2]; k <= hi[2]; ++k)
+        for (int j = lo[1]; j <= hi[1]; ++j)
+          for (int i = lo[0]; i <= hi[0]; ++i) {
+            size_t l = IDX(i, j, k);
+
+            if (transpose) {
+              if (source != MPI_PROC_NULL)
+                u[l] += recv[count];
+            } else {
+              u[l] = source != MPI_PROC_NULL ? recv[count] : 0.0;
+            }
+
+            ++count;
+          }
+    }
+  }
+
+  free(send);
+  free(recv);
+}
